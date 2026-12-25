@@ -5,9 +5,12 @@ on:
     branches: [main]
 permissions:
   contents: read
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   baseline:
-    runs-on: ubicloud-standard-2-ubuntu-2404
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
       NODE_OPTIONS: --max-old-space-size=512
@@ -38,4 +41,4 @@ jobs:
           name: example-test-results
           path: ${{ runner.temp }}/convex-sandbox-e2e
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 3
