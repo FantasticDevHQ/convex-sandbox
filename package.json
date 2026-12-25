@@ -40,18 +40,18 @@
   "peerDependencies": {
     "convex": "^1.49.0",
     "convex-test": "^0.0.66",
-    "@boatdev/sdk": "1.13.0"
+    "@boatdev/sdk": "1.17.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@boatdev/sdk": "1.13.0",
-    "@playwright/test": "1.64.1",
-    "@types/node": "^22.0.0",
+    "@biomejs/biome": "2.6.11",
+    "@boatdev/sdk": "1.17.0",
+    "@playwright/test": "1.66.1",
+    "@types/node": "^26.6.12",
     "convex": "1.49.0",
-    "convex-test": "0.0.66",
-    "prettier": "3.9.10",
-    "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "convex-test": "0.0.76",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=22"
