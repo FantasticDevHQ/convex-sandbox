@@ -9,7 +9,7 @@ concurrency:
 jobs:
   build:
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
-    runs-on: ubicloud-standard-2-ubuntu-2404
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
       NODE_OPTIONS: --max-old-space-size=512
@@ -39,7 +39,7 @@ jobs:
           name: baseline-candidate
           path: ${{ runner.temp }}/convex-sandbox-candidate
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 3
       - name: Save browser verification artifacts
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -47,10 +47,10 @@ jobs:
           name: candidate-example-tests
           path: ${{ runner.temp }}/convex-sandbox-e2e
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 3
   attest:
     needs: build
-    runs-on: ubicloud-standard-2-ubuntu-2404
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
       contents: read

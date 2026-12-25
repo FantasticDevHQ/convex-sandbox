@@ -137,7 +137,7 @@ test("candidate workflow is manual/default-branch only and separates build from 
   assert.doesNotMatch(attest, /actions\/checkout|run:/);
   assert.match(attest, /needs: build/);
   assert.equal(
-    (text.match(/runs-on: ubicloud-standard-2-ubuntu-2404/g) ?? []).length,
+    (text.match(/runs-on: ubuntu-24\.04/g) ?? []).length,
     2,
   );
 });
