@@ -40,11 +40,11 @@
   "peerDependencies": {
     "convex": "^1.49.0",
     "convex-test": "^0.0.66",
-    "@boatdev/sdk": "1.17.0"
+    "@boatdev/sdk": "1.13.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
-    "@boatdev/sdk": "1.17.0",
+    "@boatdev/sdk": "1.13.0",
     "@playwright/test": "1.66.1",
     "@types/node": "^26.6.12",
     "convex": "1.49.0",
