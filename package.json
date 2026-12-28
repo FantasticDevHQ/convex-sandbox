@@ -39,7 +39,7 @@
   },
   "peerDependencies": {
     "convex": "^1.49.0",
-    "convex-test": "^0.0.66",
+    "convex-test": "^0.0.66 || ^0.0.76",
     "@boatdev/sdk": "1.13.0"
   },
   "devDependencies": {
