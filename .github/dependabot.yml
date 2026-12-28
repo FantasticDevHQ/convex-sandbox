@@ -10,6 +10,10 @@ updates:
     open-pull-requests-limit: 2
     commit-message:
       prefix: chore(deps)
+    ignore:
+      # Exact public peer: every Boat capability is audited against this SDK version (docs/boat/guide.md).
+      # Upgrade it on purpose, together with that audit.
+      - dependency-name: "@boatdev/sdk"
     groups:
       production-dependencies:
         dependency-type: production
